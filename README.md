@@ -3,7 +3,7 @@
 Hangi modeli indireceğin ve nasıl çalıştıracağın. TÜBİTAK'ın kendi sayfasındaki
 rakamlarla, üstüne o sayfanın söylemediği kısımla.
 
-[@sifirdanclaude](https://instagram.com/sifirdanclaude) · Video 4'ün eki
+[@benoguzhansenturk](https://instagram.com/benoguzhansenturk) · Video 4'ün eki
 
 ---
 
